@@ -1,0 +1,9 @@
+{
+  "description": "A simple structural block modulation app called Construção Rápido, with a floor plan scanner, wall list, first-course pagination preview and a PDF report.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Construção Rápido",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "construcao-rapido"
+}

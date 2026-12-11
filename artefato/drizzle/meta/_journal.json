@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796778061349,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796778061349,
+      "tag": "0002_users_projects_walls",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796830138333,
+      "tag": "0003_add_block_line_to_projects",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796833905700,
+      "tag": "0004_add_mid_conns_to_walls",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796837937426,
+      "tag": "0005_add_manual_pillars_to_walls",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796843878274,
+      "tag": "0006_add_pillar_model_and_spacing_to_walls",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1796854472663,
+      "tag": "0007_add_spacing_pillar_height_to_walls",
+      "breakpoints": true
+    }
+  ]
+}

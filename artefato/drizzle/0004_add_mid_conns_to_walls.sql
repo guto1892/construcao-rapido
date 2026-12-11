@@ -1,0 +1,1 @@
+ALTER TABLE walls ADD COLUMN mid_conns_json TEXT NOT NULL DEFAULT '[]';
